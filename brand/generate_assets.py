@@ -365,7 +365,7 @@ def main() -> None:
     for i, c in enumerate([AMBER, SLATE, WHITE]):
         sx = 602 + i * 28
         od.rounded_rectangle((sx, 550, sx + 16, 566), radius=3, fill=c)
-    draw_tracked_text(od, (1216, 548), "fransanchezm.dev", o_foot_font, SLATE_LIGHT, tracking=1.8, anchor_x="right")
+    draw_tracked_text(od, (1216, 548), "hikori.app", o_foot_font, SLATE_LIGHT, tracking=1.8, anchor_x="right")
 
     og.convert("RGB").save(ROOT / "banners" / "hikori-og-1280x640.png", "PNG")
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://fransanchezm.dev">
+  <a href="https://hikori.app">
     <img src="https://raw.githubusercontent.com/hikori-dev/.github/main/brand/banners/hikori-github-banner.png" alt="Hikori Dev — Independent mobile app studio building privacy-first, offline-capable Flutter apps" width="100%" />
   </a>
 </p>
@@ -7,7 +7,7 @@
 <h3 align="center">Privacy-first, offline-capable Flutter apps for Android &amp; iOS.</h3>
 
 <p align="center">
-  <a href="https://fransanchezm.dev">Website &amp; Portfolio</a>
+  <a href="https://hikori.app">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/hikori-dev/.github/blob/main/brand/BRAND_GUIDELINES.md">Brand Guidelines</a>
   &nbsp;·&nbsp;
@@ -30,5 +30,5 @@
 ### Brand &amp; Links
 
 - **Identity &amp; Assets:** [Brand Guidelines](https://github.com/hikori-dev/.github/blob/main/brand/BRAND_GUIDELINES.md)
-- **Developer Site &amp; Portfolio:** [fransanchezm.dev](https://fransanchezm.dev)
+- **Website:** [hikori.app](https://hikori.app)
 - **Maintainer:** [@xaxokevin](https://github.com/xaxokevin)
