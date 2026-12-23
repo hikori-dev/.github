@@ -309,11 +309,11 @@ def main() -> None:
 
     tx = div_x + 48
     banner.alpha_composite(b_word, (tx, 76))
-    draw_tracked_text(bd, (tx + 3, 178), "DEV  ·  SOFTWARE STUDIO", b_sub_font, SLATE_LIGHT, tracking=4.4)
-    bd.text((tx + 2, 214), "Independent mobile app studio building Flutter apps.", font=b_tag_font, fill=(203, 213, 225))
+    draw_tracked_text(bd, (tx + 3, 178), "SOFTWARE STUDIO", b_sub_font, SLATE_LIGHT, tracking=4.4)
+    bd.text((tx + 2, 214), "Clear software for everyday life. Built to last.", font=b_tag_font, fill=(203, 213, 225))
 
     px = tx + 2
-    for label, is_acc in [("PRIVACY-FIRST", True), ("OFFLINE-FIRST", False), ("ANDROID & iOS", False)]:
+    for label, is_acc in [("PRIVACY BY DESIGN", True), ("PRODUCT ENGINEERING", False), ("CROSS-PLATFORM", False)]:
         pw = draw_pill(bd, px, 264, label, b_pill_font, accent=is_acc)
         px += pw + 10
 
@@ -351,12 +351,12 @@ def main() -> None:
 
     otx = odiv_x + 56
     og.alpha_composite(o_word, (otx, 178))
-    draw_tracked_text(od, (otx + 4, 298), "DEV  ·  SOFTWARE STUDIO", o_sub_font, SLATE_LIGHT, tracking=5.0)
-    od.text((otx + 2, 352), "Privacy-first, offline-capable", font=o_desc_font, fill=(226, 232, 240))
-    od.text((otx + 2, 390), "Flutter apps for Android & iOS.", font=o_desc_font, fill=(226, 232, 240))
+    draw_tracked_text(od, (otx + 4, 298), "SOFTWARE STUDIO", o_sub_font, SLATE_LIGHT, tracking=5.0)
+    od.text((otx + 2, 352), "Clear software for everyday life.", font=o_desc_font, fill=(226, 232, 240))
+    od.text((otx + 2, 390), "Built to last.", font=o_desc_font, fill=(226, 232, 240))
 
     opx = otx + 2
-    for label, is_acc in [("PRIVACY-FIRST", True), ("OFFLINE-FIRST", False), ("FLUTTER", False)]:
+    for label, is_acc in [("PRIVACY BY DESIGN", True), ("PRODUCT ENGINEERING", False), ("CROSS-PLATFORM", False)]:
         pw = draw_pill(od, opx, 456, label, o_pill_font, accent=is_acc)
         opx += pw + 12
 
