@@ -1,6 +1,6 @@
 # Hikori Dev — Brand Guidelines
 
-Official visual identity and usage guide for **Hikori Dev** (`hikori-dev`), an independent mobile app studio building privacy-first, offline-capable Flutter apps for Android and iOS.
+Official visual identity and usage guide for **Hikori Dev** (`hikori-dev`), an independent software studio that designs and builds clear, privacy-first digital products — from local tools to connected cloud experiences — for mobile, web and beyond.
 
 > **Core rule:** All brand assets are derived from the approved master logo (`brand/source/hikori-logo-master.jpg`). Do not redraw, distort, recolor, or replace the isometric **H** monogram.
 
@@ -74,23 +74,32 @@ Sampled directly from the approved master logo swatches and isometric facets:
 - **UI & Editorial Sans (recommended):** `Avenir Next` (macOS/iOS native) or `Inter` / `Plus Jakarta Sans` (web/cross-platform):
   - Medium (`500`) for subtitles and section eyebrows.
   - Regular (`400`) for body copy and taglines.
-- **Technical / Badge Mono:** `SF Mono` / `JetBrains Mono` for pills (`PRIVACY-FIRST`, `OFFLINE-FIRST`, `FLUTTER`) and metadata labels.
+- **Technical / Badge Mono:** `SF Mono` / `JetBrains Mono` for pills (`PRIVACY BY DESIGN`, `PRODUCT ENGINEERING`, `CROSS-PLATFORM`) and metadata labels.
 
 ---
 
 ## 4. Brand Voice & Messaging
 
 - **Tone:** Calm, precise, engineering-led, transparent. No hype, no dark patterns, no buzzword bloat.
-- **One-line descriptor:** *Independent mobile app studio building privacy-first, offline-capable Flutter apps.*
+- **One-line descriptor:** *Independent software studio building clear, privacy-first products for everyday life — local, connected, mobile or web.*
 - **Core pillars:**
-  - **Offline-first** — core flows work reliably on-device without depending on a network connection.
-  - **Privacy by design** — minimal data collection, client-side encryption for personal cloud data, and explicit consent flows.
-  - **Clean engineering** — feature-first architecture, immutable state, automated quality checks, and multi-language localization.
-  - **Sustainable infrastructure** — isolated per-app environments designed to stay lean and predictable.
+  - **Architecture in service of the problem** — local, on-device operation when the device is enough; cloud when it adds real value (sync, collaboration, shared services). The architecture follows the problem, never a dogma.
+  - **Privacy and control by design** — minimal data collection, explicit consent, and strong protection (including encryption) whenever data reaches the cloud. No unverified claims.
+  - **Clean engineering** — maintainable, accessible, tested software with feature-first architecture, immutable state, multi-language localization and no phantom features or invented metrics.
+  - **Sustainable infrastructure** — isolated per-product environments designed to stay lean and scale predictably.
+- **Technology is not the brand.** Tools (Flutter, Cloudflare, Firebase, etc.) are implementation choices per product and are not part of the studio's public positioning.
 
 ---
 
-## 5. Regenerating Assets
+## 5. Brand Origin / Origen del nombre
+
+**EN:** Hikori blends two Japanese roots: *hikari* (光, light and clarity) and *iki* (生き, life and everyday rhythm). Together they capture how the studio builds: clear, honest software crafted to solve real everyday problems without noise or unnecessary friction.
+
+**ES:** Hikori nace de la unión de dos raíces japonesas: *hikari* (光, luz y claridad) e *iki* (生き, vida y pulso cotidiano). Ese cruce resume la forma de construir del estudio: software claro, honesto y bien iluminado por dentro, pensado para resolver problemas reales del día a día sin ruido ni fricción innecesaria.
+
+> Use the origin text on the studio site and in press material as an editorial note. It speaks for the studio, never for an individual.
+
+## 6. Regenerating Assets
 
 All derived assets are reproducibly generated from `brand/source/hikori-logo-master.jpg`:
 

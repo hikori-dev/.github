@@ -1,34 +1,32 @@
 <p align="center">
   <a href="https://hikori.app">
-    <img src="https://raw.githubusercontent.com/hikori-dev/.github/main/brand/banners/hikori-github-banner.png" alt="Hikori Dev — Independent mobile app studio building privacy-first, offline-capable Flutter apps" width="100%" />
+    <img src="https://raw.githubusercontent.com/hikori-dev/.github/main/brand/banners/hikori-github-banner.png" alt="Hikori Dev — Independent software studio building clear, privacy-first products" width="100%" />
   </a>
 </p>
 
-<h3 align="center">Privacy-first, offline-capable Flutter apps for Android &amp; iOS.</h3>
+<h3 align="center">Clear software for everyday life. Built to last.</h3>
 
 <p align="center">
   <a href="https://hikori.app">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/hikori-dev/.github/blob/main/brand/BRAND_GUIDELINES.md">Brand Guidelines</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/xaxokevin">Maintainer (@xaxokevin)</a>
 </p>
 
 ---
 
 ### What we build
 
-**Hikori Dev** is an independent software studio focused on fast, calm, and dependable mobile tools crafted with Flutter. Every product is designed to work reliably on your device first—and treat user privacy as a baseline requirement, not an upsell.
+**Hikori Dev** is an independent software studio that designs and builds clear, dependable digital products — from tools that live on your device to connected cloud experiences — and treats user privacy as a baseline requirement, not an upsell.
 
 ### Principles
 
-- **Offline-first:** core flows work reliably on-device without depending on a network connection.
-- **Privacy by design:** minimal data collection, client-side encryption for personal cloud payloads, and explicit consent flows.
-- **Clean engineering:** feature-first architecture, immutable state, automated quality gates, and multi-language localization.
-- **Cost-disciplined cloud:** isolated per-app environments designed to stay lean and sustainable.
+- **Architecture in service of the problem:** local when the device is enough; cloud when it adds real value (sync, collaboration, services).
+- **Privacy and control by design:** minimal data collection, explicit consent, and strong protection when data reaches the cloud.
+- **Clean engineering:** maintainable, accessible, tested software with no phantom features or invented metrics.
+- **Sustainable infrastructure:** isolated per-product environments designed to stay lean and scale predictably.
 
 ### Brand &amp; Links
 
 - **Identity &amp; Assets:** [Brand Guidelines](https://github.com/hikori-dev/.github/blob/main/brand/BRAND_GUIDELINES.md)
 - **Website:** [hikori.app](https://hikori.app)
-- **Maintainer:** [@xaxokevin](https://github.com/xaxokevin)
+- **Contact:** [support@hikori.app](mailto:support@hikori.app)
